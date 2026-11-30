@@ -225,6 +225,27 @@ const formatDate = (date: Date): string =>
     display: block;
   }
 
+  article :global(.post-screenshot) {
+    margin: 0.2rem 0 0.4rem;
+  }
+
+  article :global(.post-screenshot-narrow) {
+    width: min(100%, 460px);
+    margin-inline: auto;
+  }
+
+  article :global(.post-screenshot img) {
+    width: 100%;
+    border-radius: 12px;
+  }
+
+  article :global(.post-screenshot figcaption) {
+    margin-top: 0.55rem;
+    color: #686868;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+
   .logo-sticky {
     position: fixed;
     top: clamp(1.5rem, 3vw, 2rem);
