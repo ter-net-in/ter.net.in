@@ -10,7 +10,7 @@ COPY . .
 RUN bun run build
 
 # ── Stage 2: Serve ───────────────────────────────────────────────────────────
-FROM caddy:2-alpine
+FROM caddy:2.11-alpine
 
 COPY --from=builder /app/dist /srv
 COPY Caddyfile.server /etc/caddy/Caddyfile
